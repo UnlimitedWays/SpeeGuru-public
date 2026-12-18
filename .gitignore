@@ -1,0 +1,20 @@
+# Models: ~300 MB, fetched separately. See README.
+models/
+
+# Build products
+bin/
+*.o
+
+# Runtime
+asrd.sock
+asrd.lock
+__pycache__/
+*.pyc
+
+.DS_Store
+
+# Local AI/editor worktrees
+.claude/
+
+# Packaged distributions
+dist/
